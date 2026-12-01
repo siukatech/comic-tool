@@ -56,6 +56,9 @@ node comic-tool.js My 7z 1400 New_My "" "1,3,5"
 
 # 有密碼兼 skip 第 2 步
 node comic-tool.js CLAMP 7z 1400 CLAMP_X 'my_password' "2"
+
+# 已unzip, skip 第 1 步
+node ~/Documents/development/workspace/siukatech/comic-tool/comic-tool.js "YotsubaTo" zip 1400 YotsubaToXXX '' "1"
 ```
 
 ### Output Results
